@@ -2,7 +2,7 @@
 Use the `mvn archetype:generate` command to create a new project from an archetype template. This command prompts you to specify the groupId, artifactId, and version of your project, which are key identifiers in Maven’s convention. For example: 
 
 ```
-mvn archetype:generate -DgroupId=**com.example** -DartifactId=**my-app** -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+mvn archetype:generate -DgroupId=com.example -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 ```
 
 # Running Tests
